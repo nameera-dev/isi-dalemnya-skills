@@ -1,0 +1,21 @@
+name: shorts_build_qc
+title: Animated Shorts Build and QC
+description: Build and quality-check a 45 to 55 second animated story Short so caption, voiceover and visual defects are caught before publishing.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/workspace/audits/2026-11-26-channel-analytics-diagnosis.md
+  - ~/workspace/audits/2026-11-25-shechtman-daily-loop.md
+  - ~/workspace/shechtman/the-crystal-that-couldnt-exist-final.mp4
+  measurement:
+    proxy_metric_id: published_shorts_defect_rate
+    success_criterion: At least two Shorts ship in the window on the new template with Flow last-frame chaining and none carries a user-reported caption overlap or user-caught visual defect or character drift
+    window_days: 30
+  needs_review: false
+  rationale: 'Diagnosis 2026-11-26: stayed 68.4 percent and average view duration 26 to 32 seconds, so the new 45 to 55 second template is now the standard, proven by Shechtman v3 at zero new credits. The skill still says 60 seconds and forbids Flow last frame chaining. Repair pass: the Omni/Veo contradiction is fixed by limiting Veo 3.1 Lite to character-free wide shots and limiting the one-model-family rule to clips that show a character, so the Veo exception carries no character design to drift.'
+  review_after: 2026-12-26T08:32:46.356138+00:00
+  reviewed_at: 2026-11-26T08:32:46.356138+00:00
+  run_id: sirun_e75fc4d70f0f458baa83b4b3110e1488

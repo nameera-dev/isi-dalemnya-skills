@@ -1,0 +1,21 @@
+name: blender_explainer_build
+title: Blender Explainer Build
+description: Build a 3D engineering explainer Short in headless Blender on the Mac, from ready-made assets to a QC-checked render.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: blender_explainer_rework_rate
+    success_criterion: At least one Blender explainer build ships in the 30-day window and no shipped build needs a re-render for a craft-gate, visual-richness, large-plane footprint or Mac-render defect, and no Mac render starts on battery power, in parallel, or without caffeinate
+    window_days: 30
+  needs_review: false
+  review_after: 2026-12-28T08:33:37.788643+00:00
+  reviewed_at: 2026-11-28T08:33:37.788643+00:00
+  evidence_handles:
+  - ~/workspace/audits/LESSONS.md
+  - /home/hatch/workspace/custom-skills/blender_explainer_build/SKILL.md
+  - /home/hatch/workspace/custom-skills/explainer-3d/SKILL.md
+  rationale: LESSONS 51, 52 and 53 dated 2026-11-28 are new since the last audit watermark dated 2026-11-27. Sumur v3 was judged flat and uninteresting and Rumah Gua v1 shipped a pale empty interior with a small stiff protagonist and a distant wide camera while scene_check, caption overlap 0, loudness and md5 all passed, because the craft rules were guidance the producing agent self-passed. The same window adds the Mac sleeping mid-Remotion render without caffeinate, a 100 to 41 percent battery drain from one render, and the kandang wire-through-house defect recurring from 24 Nov as LESSONS 47. The managed blender_explainer_build skill is the installable vehicle because explainer-3d has no skill.yaml and no managed mark, so this loop cannot update it. The update adds only the missing measurable gates and preserves the existing reference-audit, still-QC, full-watch and wire rules.
+  run_id: sirun_d2dec3b63b21496ba1e6a8ec7df526cf
