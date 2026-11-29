@@ -78,7 +78,7 @@
 
 - Show time passing visually whenever the script crosses hours, days or seasons — keyframed sun elevation or a day-night cycle, moving shadows, or a calendar or season marker — because an unmarked jump from day to night reads as a continuity error.
 
-- Build one repeated measuring prop (thermometer, pressure gauge, measuring ruler, scale) when the topic has a key quantity, and show it at least 3 times with a changed reading as the escalation climbs, because the returning prop is a visual re-hook (the HOWCOME thermometer pattern).
+- Build one repeated score prop — a visual state marker, not necessarily a number or a thermometer — and show it at least 3 times with its STATE changed as the escalation climbs (a counter dropping 20 to 19 to SAFE, a bucket filling, a water line rising, rings stacking as a well deepens, a crack spreading), because progress that reads with the sound off is a visual re-hook (the HOWCOME thermometer is only one form of it; the full rule is the prop skor gate in explainer-3d section 3A).
 
 - Make each escalation step visually distinct — a new structure, a new material, or a shot type not yet used in the video — and fail an escalation that repeats the previous step's visual under new narration, because sameness reads as padding even when the words advance.
 
