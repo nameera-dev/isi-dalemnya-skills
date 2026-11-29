@@ -64,6 +64,26 @@
 
 - Apply the Release Perfect gate before any release and hold a video with any known visual defect, however small and however close the publish slot, until the defect is revised and passes review again, because the schedule moves and the quality does not.
 
+## Animate to the HOWCOME standard (measurable gates, 2026-11-29 — LESSONS #63)
+
+- Map every voiceover line to one visible body verb in the build brief before you build (pouring, climbing, digging, lifting, sleeping, shivering), and fail any beat whose only action is the character standing or the camera staring at a building, because a diorama beat reads dead beside HOWCOME's acting mannequin (Yakhchal teardown frames: the protagonist kneels and reaches into the ice, pours, climbs, sleeps).
+
+- Give every hero action an anticipation of at least 3 frames before the main move and a follow-through or overshoot at the end of it, and set camera and hero-object motion to bezier ease curves, never linear interpolation, because linear motion reads robotic and a move with no anticipation reads weightless.
+
+- Add secondary motion for every invisible process the narration names — heat, air, water, smoke shown as moving particles, arrows or flow lines inside the scene — because a process that is only narrated is invisible on screen.
+
+- Keep idle micro-motion (breath, small sway, cloth or foliage drift) on characters and set pieces that are nominally still, and fail any span longer than 1 second in which nothing in the frame moves, because a frozen frame reads as a render error.
+
+- Change the shot or move the camera meaningfully (push-in, pan, tracking the action) at least every 4 seconds, meet the per-video shot quota of at least one wide establishing shot, one top-down and one cross-section where the topic is a structure, on top of the 60 percent close-up action rule, and never repeat the same angle and distance in two consecutive shots, because a static camera on a static subject is where viewers swipe away.
+
+- Show time passing visually whenever the script crosses hours, days or seasons — keyframed sun elevation or a day-night cycle, moving shadows, or a calendar or season marker — because an unmarked jump from day to night reads as a continuity error.
+
+- Build one repeated measuring prop (thermometer, pressure gauge, measuring ruler, scale) when the topic has a key quantity, and show it at least 3 times with a changed reading as the escalation climbs, because the returning prop is a visual re-hook (the HOWCOME thermometer pattern).
+
+- Make each escalation step visually distinct — a new structure, a new material, or a shot type not yet used in the video — and fail an escalation that repeats the previous step's visual under new narration, because sameness reads as padding even when the words advance.
+
+- Extend the pre-render still gate with one mid-motion frame per action beat, sampled near the middle of the action's frame range, plus a per-beat animation checklist (anticipation present, ease not linear, secondary motion present, idle alive, body verb matches the line map), and fail a beat whose mid-motion frame reads as a still pose, because pose stills alone cannot prove the motion is alive.
+
 ## Animate without silent drift
 
 - Key the from state at the start of every animated segment and pin the value at each segment boundary, because sparse keyframes with bezier curves drift silently across the timeline.
