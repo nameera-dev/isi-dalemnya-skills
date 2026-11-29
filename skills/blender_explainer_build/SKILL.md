@@ -10,6 +10,8 @@
 
 - Prefer ready-made CC0 models for animals, trees and fences over modelling characters from primitives, and check the licence of every asset before you use it in a video that will publish.
 
+- Model every character, animal and hero object you build yourself — never assemble one from raw primitives. A body of scaled spheres, cones and cylinders stuck together reads as a blobby toy at close-up range and fails the still gate. Build with parametric lofting along a spine, extruded profiles, layered curved ribbons and bevelled edited mesh instead, the way the Ayam v2 hen is built (`ayam_v2_builder.py`, kept as a permanent library asset: one lofted body, one S-curve neck-head loft, an extruded serrated comb, ribbon tail feathers, toed clawed feet, and head, wing and tail pivots for animation). Primitives are allowed only as starting stock you then edit, for minor parts whose shape genuinely is that primitive (eyes, eggs), or for non-hero background dressing. Judge every self-built character from a close-up still at the gate before it enters a scene.
+
 - Credit a CC-BY asset in the video description when you publish with it, and keep the licence note beside the asset file.
 
 - Start from the shared common.py foundation that made guardrail work for the house, the mannequin character, materials and strata, and do not rebuild those from plain bpy calls alone, because a build that starts from scratch re-learns the defects the shared foundation already fixed.
@@ -39,6 +41,28 @@
 - Treat every user-caught recurring defect pattern as a named item on the next gate checklist, not just a note, and check it explicitly on every new build, because a general read of the lessons file does not stop a known pattern from returning.
 
 - Stage a static animal with whole-body posing when it has no rig, and pose it so the action reads from the camera you will render.
+
+## Build to the 80 to 90 second event hook standard
+
+- Target 80 to 90 seconds of finished runtime with 8 to 9 escalations of different kinds, a re-hook about every 10 seconds and a mini-reveal at about 50 percent of runtime, because length without that escalation density reads as padding.
+
+- Open frame 1 with a visible event, an action or a wrong method failing first, and put a 1 to 3 word overlay on that first frame, because a statement card as the hook loses viewers in the first seconds.
+
+- Name the title after the visible hook event or contradiction, not after the topic alone, because the title must promise the event the viewer sees in frame 1.
+
+- When a new script or version moves the action, recheck every affected camera from zero instead of trusting the camera inherited from the previous version, because an inherited camera does not follow action that moved.
+
+- Hide any segment that sits between the camera and the subject during a beat, such as a front wall, a roof plane or a fence, and restore it after the beat, because an occluding segment hides the action the beat exists to show.
+
+- Fix the light for a beat at the action location and never parent it to a character who leaves the frame, because a light that leaves with the character leaves the beat dark.
+
+- Give every dark or night beat a fixed light source inside the frame at the action and measure the luminance of the night beat frame range, and fail the gate when the subject is unreadable in the still, because darkness must never swallow the subject.
+
+- Make every wide background read as land with a layered fence and vegetation reaching the horizon in a green and brown palette, and keep any dark blue horizon band out of the frame, because a sea-like band makes the set read as a toy island.
+
+- Dress every wide shot with varied trees, shrubs, stones and work props and vary the ground texture and colour across the yard, because a flat uniform ground reads as empty even when the geometry is correct.
+
+- Apply the Release Perfect gate before any release and hold a video with any known visual defect, however small and however close the publish slot, until the defect is revised and passes review again, because the schedule moves and the quality does not.
 
 ## Animate without silent drift
 
