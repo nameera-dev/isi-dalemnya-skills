@@ -44,6 +44,8 @@ Prinsip inti: **setiap gerakan mengikuti timing kata narasi.** Urutan kerja tida
 - Kamera selalu bergerak (minimal 2 keyframe), roll ≤ ±2°. Karakter menghadap kamera kecuali beat memang menuntut sebaliknya. Beat aksi: ≥ 60% close-up/makro dengan DOF f/2.0–2.8.
 - Setiap objek animasi wajib punya keyframe awal di frame kemunculannya — nilai dari scene lain bisa bocor masuk (kasus ember scene03). Sembunyikan objek dengan menenggelamkan atau skala semua sumbu; skala satu sumbu menyisakan lembaran terlihat.
 - Prop genggam kecil yang tidak terbaca dari kamera render lebih baik dihapus daripada dipaksakan (LESSONS #27, kasus teko).
+- **Beat gelap/malam wajib punya sumber cahaya tetap DI DALAM frame di lokasi aksi** (LESSONS #58, pola lampu beat tikus kandang v4 yang terbukti terbaca vs pendekatan biawak yang tertelan gelap): lampu halaman/lampu kerja yang masuk akal secara cerita, tidak ter-parent ke tokoh yang keluar frame. Kegelapan tidak boleh menelan subjek — subjek beat malam harus terbaca jelas di still gate, dan rentang frame beat malam/gelap wajib diukur luminansinya sebelum gate (frame dengan subjek tak terbaca = gate GAGAL, bukan catatan).
+- **Lingkungan wide tidak boleh terasa "diorama di pulau"** (LESSONS #58): latar belakang wide harus terbaca DARATAN/pekarangan — pagar + vegetasi/pepohonan berlapis sampai horizon, palet hijau-cokelat; pita horizon biru gelap mirip laut = cacat. Wide wajib ber-dressing (beberapa pohon bervariasi, semak, batu, tumpukan kayu/jerami, ember/perkakas — tersebar wajar, tidak menutupi aksi) dan tanah halaman wajib bervariasi tekstur/warna, bukan satu bidang rata polos. Ini penegasan terukur dari LESSONS #51.
 
 ## 4. Gerbang pemeriksa scene (tanpa render, wajib)
 
@@ -73,6 +75,7 @@ Prinsip inti: **setiap gerakan mengikuti timing kata narasi.** Urutan kerja tida
 - Tonton penuh video rakitan (full-watch), bukan cuma still — still yang lolos satu per satu bisa tetap terlihat seperti mainan saat digabung.
 - Cek: caption 0 overlap, sampel frame di momen caption padat, loudness, durasi, watermark, dan batas fakta di metadata (judul/deskripsi/komentar tidak menyajikan dramatisasi sebagai fakta literal).
 - **VO referensi tidak pernah boleh ikut ter-upload** — video uji yang memakai audio referensi wajib diganti VO sendiri sebelum publik.
+- **GERBANG RILIS PERFECT (aturan user, 2026-11-29 — LESSONS #59):** video TIDAK dirilis dengan cacat visual yang sudah diketahui, sekecil apa pun dan sedekat apa pun slot tayangnya. Cacat yang teridentifikasi di review wajib direvisi dan lulus review ulang dulu; "tayang saja, jadi pelajaran" BUKAN vonis yang sah. Tekanan jadwal tidak menurunkan standar — yang digeser jadwalnya, bukan kualitasnya.
 
 ## 7. Laporan dan arsip
 
