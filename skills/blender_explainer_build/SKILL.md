@@ -126,6 +126,10 @@
 
 - Render QC stills for every beat first, fix what the stills show, and only then start the full frame render.
 
+- Run a raycast obstruction sweep before the full render (LESSONS #70): for every camera keyframe, cast from the camera position to that beat's hero target with the depsgraph; any fence, wire, wall or post mesh crossing the sightline means the shot is reworked (move the camera inside the space, or hide that occluding segment for the beat's frame range). A still-gate pass on showcase frames does NOT clear this sweep — obstruction between showcases is exactly what it catches.
+
+- Build wood and wall materials without Wave Texture as the primary pattern (it renders as stretched zebra stripes): use Noise Texture scaled along the grain axis with Object or Box coordinates, per-plank hue/value variation, bump 0.15–0.35, roughness at least 0.75 on natural surfaces, and a 0.005–0.02 m bevel on box edges.
+
 - Do not let the producing agent pass its own visual quality, because self-passed craft rules are what let quality drop while every technical gate passed.
 
 - Judge visual quality as a separate gate from freedom from defects, and pass a build only when both gates pass, because a frame can be free of defects and still not be good.

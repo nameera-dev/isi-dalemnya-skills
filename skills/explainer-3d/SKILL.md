@@ -67,6 +67,17 @@ Acuan: video Yakhchal HOWCOME (bedah frame di `~/workspace/howcome-yakhchal/`) �
 - **Kepadatan & tekstur (penegasan, bukan aturan baru):** interior berfurnitur, material hero bertekstur, lingkungan berlapis sampai horizon — sudah diatur di Bagian 3 dan LESSONS #51/#58; di gerbang, ketiganya dinilai bersama checklist Bagian 3A ini, tidak terpisah.
 - **Gerbang still diperluas — frame tengah-gerakan:** selain still pose per beat, gerbang wajib menilai SATU frame TENGAH-GERAKAN per beat aksi (diambil di ±50% rentang frame aksinya): anggota tubuh harus terbaca di posisi transisi dan/atau objek sekunder terbaca tertinggal/mengalir. Frame tengah yang terbaca sebagai pose diam = beat itu diorama = GAGAL. Checklist animasi per beat aksi (antisipasi ada / ease bukan linear / gerak sekunder ada / idle hidup / kata kerja sesuai peta baris) dicentang satu per satu di audit gerbang.
 
+## 3B. Aturan audit full-watch (2026-11-30 — LESSONS #70, dari audit user atas kandang v3)
+
+Gerbang still pernah meloloskan video yang full-watch-nya gagal: obstruksi menyebar di luar frame showcase, tekstur zebra, horizon kosong. Aturan berikut mengikat semua produksi mulai sekarang:
+
+- **Vonis kualitas = FULL-WATCH.** Still dan frame tengah-gerakan adalah alat bantu diagnosis; keputusan lulus/gagal gerbang pra-render dan pra-upload diambil dari menonton rakitan utuh. Cacat yang hanya terlihat bergerak (obstruksi sesaat, tekstur melar, kedip skala) tidak bisa dibantah oleh still yang bersih.
+- **Obstruksi nol di SELURUH timeline, bukan hanya showcase:** untuk setiap keyframe kamera, lakukan raycast dari posisi kamera ke target beat-nya; mesh pagar/kawat/dinding/tiang yang memotong garis pandang ke subjek atau papan teks = perbaiki (geser kamera, masuk ke dalam ruang, atau sembunyikan segmen penghalang selama beat itu). Kamera yang memfilmkan aksi dari luar pagar sementara versi bersihnya memungkinkan = GAGAL.
+- **Material anti-zebra (larangan wave texture):** kayu dan dinding DILARANG memakai Wave Texture sebagai pola utama — hasilnya garis zebra tertarik. Pakai Noise Texture yang diskalakan memanjang mengikuti sumbu serat (koordinat Object/Box, bukan Generated), variasi hue/value antar-papan, bump halus 0,15–0,35, dan Roughness ≥0,75 untuk semua permukaan alami (tanah, kayu, bata, beton, kain). Setiap tepi kotak/papan/tembok diberi bevel kecil 0,005–0,02 m.
+- **Horizon wajib berlapis di setiap wide:** tanah datar yang berakhir di garis kosong = GAGAL. Wide wajib memuat minimal dua dari: kontur bukit/terrain bergelombang, lapisan siluet jauh (pohon/pagar/bangunan), langit berawan (bukan gradasi polos), set dressing di kaki bangunan (kerikil, gundukan, rumput liar, batu) yang menyamarkan sudut 90°.
+- **Interior dan kolong tidak boleh keruh:** setiap ruang dalam/bawah bangunan yang menjadi lokasi beat wajib punya fill light sendiri (area/point lembut) selain lampu beat; uji luminansi Bagian 3A berlaku juga untuk interior siang, bukan hanya beat malam.
+- **Ekspresi wajah minimum:** manekin wajib punya mata titik + hidung (sudah di fondasi) DAN alis yang bisa dikeyframe; minimal 3 momen ekspresi per video selaras tangga emosi skrip (bingung/kaget/puas), dikeyframe sebagai bagian dari koreografi beat, bukan tempelan.
+
 ## 4. Gerbang pemeriksa scene (tanpa render, wajib)
 
 - Jalankan pemeriksa kita pada SETIAP file scene yang berubah, sebelum masuk antrean render:
