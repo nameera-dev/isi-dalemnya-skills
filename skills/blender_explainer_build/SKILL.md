@@ -18,7 +18,7 @@
 
 - Write a measurable craft spec for every beat in the production brief before you build, naming the close-up share, the subject height in frame, the character pose for that beat and the set contents for that location, because a brief that only says follow the skill lets the producing agent pass its own quality.
 
-- Keep action beats at least 60 percent close-up or macro with DOF f/2.0 to 2.8, keep the camera moving, and keep an articulated protagonist acting in every beat, because a distant wide camera makes the set read as a miniature and a building-only beat is wasted scope.
+- Match the measured reference rhythm (2026-11-30, from the 46-shot HOWCOME Yakhchal teardown): hard cuts at 0.35 to 0.55 shots per second with a median shot of 1.5 to 3.0 seconds and no shot over 6.5 seconds, a static or barely drifting camera inside each shot, deep focus with the background kept sharp, one large subject per shot, and an articulated protagonist acting in every beat. Do NOT use shallow DOF (f/2.0 to 2.8) or an always-moving camera as defaults, because the reference uses neither and they make the set read as a miniature. Shot types are spread roughly evenly (top-down, cross-section with colored arrows, wide establishing, medium character action, prop-score close-ups); the old 60 percent close-up rule is withdrawn. Numbers and the full spec live in explainer-3d `references/howcome-yakhchal-spec.md`.
 
 - Judge environmental richness from the still image itself, not from the absence of geometry defects, because a frame that is correct but empty fails the standard.
 
@@ -26,7 +26,7 @@
 
 - Give cut soil a textured named strata finish with dark topsoil, orange-brown clay, golden sand and blue-grey loam plus embedded stones and roots on the cut face, because a single plain cream soil wall is a defect.
 
-- Grade to the genteng and kandang level with raised saturation and contrast, a clear directional sun shadow and saturated character accents, and use a tighter moving camera with a push-in instead of a static wide, because a pale flat palette reads as unfinished.
+- Grade to the genteng and kandang level with raised saturation and contrast, a clear directional sun shadow and saturated character accents, and use tighter framing with a large single subject instead of a distant wide (a static camera is fine, cut instead of drifting), because a pale flat palette reads as unfinished. Target the reference palette: saturated warm sand against deep blue sky with volumetric clouds by day, readable blue-violet dusk at night.
 
 - Scatter detail such as grass tufts and plants across the yard, and keep scatter out of close-up zones where chunky shapes would read badly.
 
@@ -74,7 +74,9 @@
 
 - Keep idle micro-motion (breath, small sway, cloth or foliage drift) on characters and set pieces that are nominally still, and fail any span longer than 1 second in which nothing in the frame moves, because a frozen frame reads as a render error.
 
-- Change the shot or move the camera meaningfully (push-in, pan, tracking the action) at least every 4 seconds, meet the per-video shot quota of at least one wide establishing shot, one top-down and one cross-section where the topic is a structure, on top of the 60 percent close-up action rule, and never repeat the same angle and distance in two consecutive shots, because a static camera on a static subject is where viewers swipe away.
+- Cut to a new shot every 1.5 to 3 seconds on average (median 2.2 s in the reference, 0.35 to 0.55 shots per second, at most 15 percent of shots over 4 seconds, none over 6.5 seconds) and meet the shot-type quota of at least 15 percent each for top-down, cross-section with arrows where the topic is a structure or process, wide establishing and medium character action, and never repeat the same angle and distance in two consecutive shots, because a static camera on a static subject is where viewers swipe away. Run `ref-teardown/tools/ref_compare.py` on the assembled video; any FAIL line blocks upload.
+- Draw every invisible process as a large 2D-gradient arrow that moves into the cutaway shot (red for heat, blue for cold or wind) and keep one color per process for the whole video, because the reference carries its physics with arrows, not text.
+- Burn captions in the measured reference style: all lowercase, white, bold geometric sans, no box, centered at about 65 percent frame height, 64 to 72 px at 1080 wide, 1 to 3 words per card with words accumulating in the same card, one fixed position for the whole video.
 
 - Show time passing visually whenever the script crosses hours, days or seasons — keyframed sun elevation or a day-night cycle, moving shadows, or a calendar or season marker — because an unmarked jump from day to night reads as a continuity error.
 

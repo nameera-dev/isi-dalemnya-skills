@@ -1,0 +1,5 @@
+name: howcome-director
+title: HOWCOME Director — Lembar Sutradara Shot-per-Shot
+description: Ubah naskah explainer 3D menjadi lembar sutradara shot-per-shot (ritme, jenis shot, panah, prop skor, lelucon, reveal) yang dikunci ke profil terukur video HOWCOME Yakhchal, plus tujuh pengungkit untuk MELEBIHI acuan, lalu ukur hasil render dengan shot_qc.
+category: Creation
+include_in_prompt: false
